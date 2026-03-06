@@ -18,7 +18,7 @@ const Nav = () => {
 >
             <p className='font-bold text-2xl tracking-tight'>Romic</p>
 
-            <ul className="hidden md:flex gap-10 list-none m-0 p-0">
+            <ul className="flex md:flex gap-10 list-none m-0 p-0">
                 {["Services", "Portfolio", "Contact"].map((l) => (
                     <li key={l}>
                         <button onClick={() => go(l.toLowerCase())}
