@@ -7,7 +7,12 @@ const Nav = () => {
 
     const { dark, setDark, scrolled, setScrolled } = useContext(Defaultcontext);
 
-
+    const go = (id) => {
+        const element = document.getElementById(id);
+        if (element) {
+            element.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+    };
     return (
         <nav
   className={`fixed top-0 inset-x-0 z-50 flex items-center justify-between px-4 py-4 md:px-16 transition-all duration-300 ${
@@ -16,7 +21,12 @@ const Nav = () => {
       : "bg-transparent"
   }`}
 >
-  <p className="font-bold text-xl md:text-2xl tracking-tight">Romic</p>
+  <p 
+    className="font-bold text-xl md:text-2xl tracking-tight cursor-pointer"
+    onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+  >
+    Romic
+  </p>
 
   <ul className="flex items-center gap-4 md:gap-10 list-none m-0 p-0">
     {["Services", "Portfolio", "Contact"].map((l) => (

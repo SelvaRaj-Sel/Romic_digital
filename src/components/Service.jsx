@@ -51,7 +51,7 @@ const Service = () => {
                 </div>
             </section>
 
-            <section className={`px-6 md:px-16 py-18 ${dark ? "" : "bg-gray-500/35 "}`}>
+            <section id="services" className={`px-6 md:px-16 py-18 scroll-mt-20 ${dark ? "" : "bg-gray-500/35 "}`}>
 
                 <div>
                     <p className="text-xs font-semibold uppercase tracking-[0.22em] mb-3 text-[#D4852A]" style={{ fontFamily: "'Outfit',sans-serif" }}>What We Do</p>

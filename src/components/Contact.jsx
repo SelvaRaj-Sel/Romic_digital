@@ -28,8 +28,8 @@ const Contact = () => {
     };
 
     return (
-        <section
-            className={`relative px-6 md:px-16 py-4 overflow-hidden ${dark ? "" : "bg-gray-500/35"}`}
+        <section id="contact"
+            className={`relative px-6 md:px-16 py-4 overflow-hidden scroll-mt-20 ${dark ? "" : "bg-gray-500/35"}`}
         >
 
             <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24 items-start">

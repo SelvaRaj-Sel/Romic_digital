@@ -21,8 +21,8 @@ const Portfolio = () => {
   ];
 
   return (
-    <section
-      className= {`px-6 md:px-16 py-20 ${dark ? "" : "bg-gray-500/35"}`}
+    <section id="portfolio"
+      className= {`px-6 md:px-16 py-20 scroll-mt-20 ${dark ? "" : "bg-gray-500/35"}`}
       
     >
 
